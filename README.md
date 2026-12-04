@@ -1,4 +1,4 @@
-# A Mathematical Model for Authorization Consistency in Persistent Multiagent Artificial Intelligence Systems
+# A Formal Model for Revalidating Delegated Authority at Commit Time in Persistent Multiagent Systems
 
 **Nabil Almashfi**  
 Department of Software Engineering, College of Computer and Information Sciences, Jouf University

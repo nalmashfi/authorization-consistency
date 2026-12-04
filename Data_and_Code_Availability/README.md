@@ -1,6 +1,6 @@
 # Data and Code Availability
 
-*A Mathematical Model for Authorization Consistency in Persistent Multiagent Artificial Intelligence Systems*  
+*A Formal Model for Revalidating Delegated Authority at Commit Time in Persistent Multiagent Systems*  
 Nabil Almashfi
 
 For the runtime evaluation, S7 provides measurements by graph size, operation, and concurrency level in the configurations reported in the manuscript. For the external benchmarks, S8 documents the registered design and the evidence mappings, while S9 records decisions on individual AgentDojo calls. The replay uses previously recorded calls. To locate the source of a manuscript value, the correspondence between results and files is as follows.

@@ -1,6 +1,6 @@
 # Supplementary Materials
 
-*A Mathematical Model for Authorization Consistency in Persistent Multiagent Artificial Intelligence Systems*  
+*A Formal Model for Revalidating Delegated Authority at Commit Time in Persistent Multiagent Systems*  
 Nabil Almashfi
 
 For the authorization model, S1 and S2 give the proofs and the runtime checks needed to enforce its properties. For the evaluation, S3 through S9 give the experimental conditions, reported results, and limits of the available evidence. The identifiers match those in the manuscript. To locate the material supporting a particular algorithm, table, or figure, the index lists the nine supplements as follows.
